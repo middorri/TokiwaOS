@@ -1,4 +1,4 @@
-# Tokiwa OS
+# Tokiwa OS | 常盤 オペレーティングシステム
 
 A two-stage x86 real-mode system: a 512-byte boot sector that loads a kernel
 from disk, and a 16-bit kernel that provides a text-mode shell over the BIOS.
